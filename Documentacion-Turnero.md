@@ -1,3 +1,4 @@
 1. [Casos de Uso](https://github.com/dev-darenas/turnero/wiki/Requisitos)
-2. MER
-3. Manual de instalacion
+1. Requerimientos
+1. MER
+1. Manual de instalacion
