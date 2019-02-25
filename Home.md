@@ -1,1 +1,4 @@
-Welcome to the turnero wiki!
+1. [Casos de Uso](https://github.com/dev-darenas/turnero/wiki/Requisitos)
+1. [Requerimientos](https://github.com/dev-darenas/turnero/wiki/Requerimientos)
+1. MER
+1. Manual de instalacion
