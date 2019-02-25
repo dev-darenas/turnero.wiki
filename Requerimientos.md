@@ -1,0 +1,1 @@
+En esta pagina vamos a describir los requerimientos del sistema
