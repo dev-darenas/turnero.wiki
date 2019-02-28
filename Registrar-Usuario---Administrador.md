@@ -1,12 +1,12 @@
 - ## **REGISTRAR USUARIO \- ADMINISTRADOR**
    * Este proceso corresponde al rol administrador(es) para concebir la información de algún usuario.
 - ### **CAMPOS**
-   * Nombre -> Ingresar sus dos nombres (si los tiene).
-   * Apellido -> Ingresar sus dos apellidos (si los tiene).
-   * Celular -> Ingresar el número de teléfono del usuario a registrar.
-   * Email -> Ingresar el email del usuario.
-   * Password -> Ingresar la contraseña del usuario.
-   * Rol -> Ingresar el rol que tiene dentro de la entidad.
+   * **Nombre** -> Ingresar sus dos nombres (si los tiene).
+   * **Apellido** -> Ingresar sus dos apellidos (si los tiene).
+   * **Celular** -> Ingresar el número de teléfono del usuario a registrar.
+   * **Email** -> Ingresar el email del usuario.
+   * **Password** -> Ingresar la contraseña del usuario.
+   * **Rol** -> Ingresar el rol que tiene dentro de la entidad.
 - ### **VALIDACIONES**
    * Sacando el código postal el numero de teléfono debe tener máximo 10 dígitos.
    * El email de ser existente, activo, deber tener el arroba ***@*** y final debe tener un ***.com*** ó ***.es***.
