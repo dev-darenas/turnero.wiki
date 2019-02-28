@@ -5,4 +5,4 @@ En esta pagina vamos a describir los requerimientos del sistema
 3. [Gestión de la información del usuario](https://github.com/dev-darenas/turnero/wiki/Gesti%C3%B3n-de-la-Informaci%C3%B3n-del-Usuario.)
 4. [Registrar cliente - asesor](https://github.com/dev-darenas/turnero/wiki/Registrar-Cliente---Asesor)
 5. [Gestión de la información del cliente](https://github.com/dev-darenas/turnero/wiki/Gesti%C3%B3n-de-la-Informaci%C3%B3n-del-Cliente.)
-5. [Solicitar Turno](https://github.com/dev-darenas/turnero/wiki/Solicitud-de-Turno)
+6. [Solicitar Turno](https://github.com/dev-darenas/turnero/wiki/Solicitud-de-Turno)
