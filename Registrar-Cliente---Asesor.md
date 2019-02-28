@@ -3,6 +3,7 @@
 - ### **CAMPOS**
    * **Nombre** -> Ingresar sus dos nombres (si los tiene).
    * **Apellido** -> Ingresar sus dos apellidos (si los tiene).
+   * **Cédula** -> Ingresar el número de documento de identidad.
    * **Celular** -> Ingresar el número de teléfono del cliente a registrar.
    * **Dirección** -> Ingresar la dirección de la vivienda del cliente.
    * **Ciudad** -> Ingresar la ciudad o municipio donde vive el cliente.
