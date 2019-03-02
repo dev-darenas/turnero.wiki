@@ -3,3 +3,4 @@
 1. [Estilos](https://github.com/dev-darenas/turnero/wiki/Estilos)
 1. MER
 1. Manual de instalacion
+1. [Pruebas](https://github.com/dev-darenas/turnero/wiki/Pruebas)
