@@ -1,3 +1,5 @@
+Este es el template que vamos a usar para implmentar los estilos de la app
+
 ```
 <!doctype html>
 <html lang="en">
