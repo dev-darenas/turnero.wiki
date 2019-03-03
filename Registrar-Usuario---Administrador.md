@@ -3,6 +3,7 @@
 - ### **CAMPOS**
    * **Nombre** -> Ingresar sus dos nombres (si los tiene).
    * **Apellido** -> Ingresar sus dos apellidos (si los tiene).
+   * **Cédula** -> Ingresar el número de documento de identidad.
    * **Celular** -> Ingresar el número de teléfono del usuario a registrar.
    * **Email** -> Ingresar el email del usuario.
    * **Password** -> Ingresar la contraseña del usuario.
