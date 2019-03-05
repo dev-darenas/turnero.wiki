@@ -41,6 +41,7 @@ Este es el template que vamos a usar para implmentar los estilos de la app
     <script src="https://cdnjs.cloudflare.com/ajax/libs/countdown/2.6.0/countdown.min.js"></script>
 
     <script src="https://drive.google.com/uc?id=1jj_QJBJQP6DW-rWV3Mz3X2Kosh5wR2iZ"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@8"></script>
   </body>
 </html>
 ```
