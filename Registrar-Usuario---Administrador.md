@@ -7,7 +7,7 @@
    * **Celular** -> Ingresar el número de teléfono del usuario a registrar.
    * **Email** -> Ingresar el email del usuario.
    * **Password** -> Ingresar la contraseña del usuario.
-   * **Rol** -> Ingresar el rol que tiene dentro de la entidad.
+   * **Rol** -> Ingresar el rol que tiene dentro de la entidad. -> Administrador, cajero, Asesor
 - ### **VALIDACIONES**
    * Sacando el código postal el numero de teléfono debe tener máximo 10 dígitos.
    * El email de ser existente, activo, deber tener el arroba ***@*** y final debe tener un ***.com*** ó ***.es***.
