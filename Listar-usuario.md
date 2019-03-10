@@ -23,11 +23,17 @@
                     <th scope="col">APELLIDO</th>
                     <th scope="col">CEDULA</th>
                     <th scope="col">CELULAR</th>
-                    <th scope="col">APELLIDO</th>
                     <th scope="col">DIRECCION</th>
                     <th scope="col">CIUDAD</th>
                     <th scope="col">EMAIL</th>
                     <th scope="col">PRODUCTO</th>
+                    <th>
+<!--<p style="right:inherit" width:250px;> <a href="#" class="btn btn-primary btn-lg active" role="button" aria-pressed="true" >+</a>-->
+
+  <button type="button" style="Background:#0900B5" class="btn btn-primary btn-lg"> +
+
+  </button></th>
+  
                   </tr>
                 </thead>
                 <tbody>
@@ -69,15 +75,10 @@
                   </tr>
                 </tbody>
               </table>
-    <CENTER>
-<!--<p style="right:inherit" width:250px;> <a href="#" class="btn btn-primary btn-lg active" role="button" aria-pressed="true" >+</a>-->
 
-  <button type="button" style="Background:#0900B5" class="btn btn-primary btn-lg">AÑADIR
-
-  </button>
-  </CENTER>
   </body>
 </html>
+
 
 
 ```
