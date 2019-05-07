@@ -31,3 +31,14 @@ CREATE TABLE `turnero`.`historico_modulo` (
   UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
 
 ```
+
+```
+CREATE TABLE `turnero`.`modulo` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `nombre` VARCHAR(45) NULL,
+  `descripcion` VARCHAR(45) NULL,
+  `estado` VARCHAR(45) NULL,
+  `accion` VARCHAR(45) NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
+```
