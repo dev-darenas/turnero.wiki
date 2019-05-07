@@ -18,3 +18,16 @@ CREATE TABLE `usuarios` (
   UNIQUE KEY `email_UNIQUE` (`email`)
 ) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
 ```
+
+
+```
+CREATE TABLE `turnero`.`historico_modulo` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `id_modulo` INT NULL,
+  `id_usuario` INT NULL,
+  `fecha_abierto` DATETIME NULL,
+  `fecha_cerrado` DATETIME NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
+
+```
