@@ -42,3 +42,21 @@ CREATE TABLE `turnero`.`modulo` (
   PRIMARY KEY (`id`),
   UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
 ```
+
+```
+CREATE TABLE `turnero`.`clientes` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `cc` VARCHAR(45) NULL,
+  `nombre` VARCHAR(45) NULL,
+  `apellido` VARCHAR(45) NULL,
+  `email` VARCHAR(45) NULL,
+  `cel` VARCHAR(45) NULL,
+  `ciudad_id` INT(2) NULL,
+  `dir` VARCHAR(45) NULL,
+  `estado` VARCHAR(45) NULL,
+  `notificar_email` TINYINT NULL,
+  `notificar_sms` TINYINT NULL,
+  `notificar_wp` TINYINT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
+```
