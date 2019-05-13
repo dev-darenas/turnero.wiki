@@ -72,3 +72,19 @@ CREATE TABLE `producto` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
 
 ```
+
+```
+CREATE TABLE `turnero`.`turno` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `id_cliente` INT NULL,
+  `num_turno` INT NULL,
+  `tipo_servicio` INT NULL,
+  `prioridad` TINYINT NULL,
+  `id_historico_modulo` INT NULL,
+  `fecha_creacion` DATETIME NULL,
+  `fecha_llamado` DATETIME NULL,
+  `fecha_terminado` DATETIME NULL,
+  `estado` VARCHAR(5) NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
+```
