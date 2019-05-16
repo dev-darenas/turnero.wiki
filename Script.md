@@ -1,7 +1,85 @@
-El script de la app
+CREATE TABLE `cliente_producto` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `id_cliente` int(11) DEFAULT NULL,
+  `id_producto` int(11) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `id_UNIQUE` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+
+CREATE TABLE `clientes` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `cc` varchar(45) DEFAULT NULL,
+  `nombre` varchar(45) DEFAULT NULL,
+  `apellido` varchar(45) DEFAULT NULL,
+  `email` varchar(45) DEFAULT NULL,
+  `cel` varchar(45) DEFAULT NULL,
+  `ciudad_id` int(2) DEFAULT NULL,
+  `direccion` varchar(45) DEFAULT NULL,
+  `estado` varchar(45) DEFAULT NULL,
+  `notificar_email` tinyint(4) DEFAULT NULL,
+  `notificar_sms` tinyint(4) DEFAULT NULL,
+  `notificar_wp` tinyint(4) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `id_UNIQUE` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
 
 
-```
+
+CREATE TABLE `historico_modulo` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `id_modulo` int(11) DEFAULT NULL,
+  `id_usuario` int(11) DEFAULT NULL,
+  `fecha_abierto` datetime DEFAULT NULL,
+  `fecha_cerrado` datetime DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `id_UNIQUE` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=29 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+
+
+
+
+CREATE TABLE `modulo` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `nombre` varchar(45) DEFAULT NULL,
+  `descripcion` varchar(45) DEFAULT NULL,
+  `estado` tinyint(4) DEFAULT NULL,
+  `accion` varchar(45) DEFAULT NULL,
+  `tipo_modulo_id` int(11) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `id_UNIQUE` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+
+
+CREATE TABLE `producto` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `nombre` varchar(45) DEFAULT NULL,
+  `estado` tinyint(4) DEFAULT NULL,
+  `descripcion` varchar(45) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `id_UNIQUE` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+
+
+
+CREATE TABLE `turno` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `id_cliente` int(11) DEFAULT NULL,
+  `num_turno` int(11) DEFAULT NULL,
+  `tipo_servicio` int(11) DEFAULT NULL,
+  `prioridad` tinyint(4) DEFAULT NULL,
+  `id_historico_modulo` int(11) DEFAULT NULL,
+  `fecha_creacion` datetime DEFAULT NULL,
+  `fecha_llamado` datetime DEFAULT NULL,
+  `fecha_terminado` datetime DEFAULT NULL,
+  `estado` varchar(5) DEFAULT NULL,
+  `puntaje` int(11) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `id_UNIQUE` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=96 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+
+
+
+
 CREATE TABLE `usuarios` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `email` varchar(45) NOT NULL,
@@ -16,75 +94,6 @@ CREATE TABLE `usuarios` (
   UNIQUE KEY `id_UNIQUE` (`id`),
   UNIQUE KEY `cedula_UNIQUE` (`cedula`),
   UNIQUE KEY `email_UNIQUE` (`email`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
-```
+) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
 
 
-```
-CREATE TABLE `turnero`.`historico_modulo` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `id_modulo` INT NULL,
-  `id_usuario` INT NULL,
-  `fecha_abierto` DATETIME NULL,
-  `fecha_cerrado` DATETIME NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
-
-```
-
-```
-CREATE TABLE `turnero`.`modulo` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `nombre` VARCHAR(45) NULL,
-  `descripcion` VARCHAR(45) NULL,
-  `estado` VARCHAR(45) NULL,
-  `accion` VARCHAR(45) NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
-```
-
-```
-CREATE TABLE `turnero`.`clientes` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `cc` VARCHAR(45) NULL,
-  `nombre` VARCHAR(45) NULL,
-  `apellido` VARCHAR(45) NULL,
-  `email` VARCHAR(45) NULL,
-  `cel` VARCHAR(45) NULL,
-  `ciudad_id` INT(2) NULL,
-  `dir` VARCHAR(45) NULL,
-  `estado` VARCHAR(45) NULL,
-  `notificar_email` TINYINT NULL,
-  `notificar_sms` TINYINT NULL,
-  `notificar_wp` TINYINT NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
-```
-
-```
-CREATE TABLE `producto` (
-  `id` int(11) NOT NULL AUTO_INCREMENT,
-  `nombre` varchar(45) DEFAULT NULL,
-  `estado` tinyint(4) DEFAULT NULL,
-  `descripcion` varchar(45) DEFAULT NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE KEY `id_UNIQUE` (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
-
-```
-
-```
-CREATE TABLE `turnero`.`turno` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `id_cliente` INT NULL,
-  `num_turno` INT NULL,
-  `tipo_servicio` INT NULL,
-  `prioridad` TINYINT NULL,
-  `id_historico_modulo` INT NULL,
-  `fecha_creacion` DATETIME NULL,
-  `fecha_llamado` DATETIME NULL,
-  `fecha_terminado` DATETIME NULL,
-  `estado` VARCHAR(5) NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
-```
